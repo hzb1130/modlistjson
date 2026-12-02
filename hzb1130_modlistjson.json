@@ -318,8 +318,8 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "",
-				"mlversion": ""
+				"tldversion": "2.60",
+				"mlversion": "0.7.2"
 			},
 			"updater": {
 				"enable": true,
