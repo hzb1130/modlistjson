@@ -294,8 +294,8 @@
 			"author": "hzb1130",
 			"previousAuthors": "",
 			"released": "2026-11-30",
-			"updated": "2026-11-25",
-			"downloadURL": "https://github.com/hzb1130/BetterFlasks/releases/download/v1.0.1/BetterFlasks.dll",
+			"updated": "2026-12-09",
+			"downloadURL": "https://github.com/hzb1130/BetterFlasks/releases/download/v1.0.2/BetterFlasks.dll",
 			"modURL": "https://github.com/hzb1130/BetterFlasks",
 			"description": "Drink hot water from flasks, plus some basic modification features.\n喝热水的保温杯。",
 			"tags": "",
@@ -318,7 +318,7 @@
 				"issues": ""
 			},
 			"testedon": {
-				"tldversion": "2.60",
+				"tldversion": "2.61",
 				"mlversion": "0.7.2"
 			},
 			"updater": {
